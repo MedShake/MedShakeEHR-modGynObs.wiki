@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki du module Gynécologie Obstétrique pour MedShakeEHR !
+Bienvenue sur le wiki du module Gynécologie Obstétrique pour MedShakeEHR !
 
 Pour tout renseignement sur MedShakeEHR, consultez son [wiki dédié](https://github.com/MedShake/MedShakeEHR-base/wiki).
 
