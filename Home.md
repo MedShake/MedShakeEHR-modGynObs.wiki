@@ -1,15 +1,13 @@
 Bienvenue sur le wiki du module Gynécologie Obstétrique pour MedShakeEHR !
 
-Pour tout renseignement sur MedShakeEHR, consultez son [wiki dédié](https://github.com/MedShake/MedShakeEHR-base/wiki).
-
 ## Qu'est-ce que ce module module Gynécologie Obstétrique pour MedShakeEHR ?
 
-Ce module est une mise en application de MedShakeEHR et de ses possibilités pour les praticiens libéraux exerçant la gynécologie obstétrique. À ce titre, Gynécologues Obstétriciens et Sages-femmes sont concernés. 
+Ce module est une mise en application de [MedShakeEHR](https://github.com/MedShake/MedShakeEHR-base/wiki) et de ses possibilités pour les praticiens libéraux exerçant la gynécologie obstétrique. À ce titre, Gynécologues Obstétriciens et Sages-femmes sont concernés. 
 Comme la base sur laquelle il s'appuie, ce module est distribué gratuitement sous licence GPL v3.
 
 ## Quel usage fait ce module de MedShakeEHR ? 
 
-Le module de gynécologie obstétrique fait une grande utilisation de toutes les fonctions de MedShakeEHR (mais pas toutes, en particulier pas celles liées au recueil de la biologie reçue et codée en HPRIM).
+Le module de gynécologie obstétrique fait une grande utilisation dedes fonctions de MedShakeEHR (mais pas toutes, en particulier pas celles liées au recueil de la biologie reçue et codée en HPRIM).
 
 ## Suivi gynécologique de la femme 
 
@@ -47,4 +45,17 @@ Le module Gynécologie Obstétrique fait usage de la fonction DICOM Worklist de 
 
 Enfin, le module intègre également les fonctions de base de MedShakeEHR qui permettent de créer à partir d'images des documents PDF ou ZIP exportables (impression, mail, support externe ...).   
 
-Documentation en cours de rédaction. À suivre ! 
+## Fonctions liées à la signature sur périphérique tactile
+
+Le module Gynécologie Obstétrique utilise cette fonctionnalité de MedShakeEHR pour la signature du consentement à l'échographie foetale. Ainsi, signé sur tablette, le consentement est rangé sous forme de PDF dans le dossier à la date du jour. 
+
+## Autres spécificités 
+
+À noter la présence d'un formulaire d'ordonnance concernant les marqueurs sériques de dépistage. Ce formulaire génère automatiquement une ordonnance comportant les informations légales et en particulièrement le formulaire de consentement. 
+
+Enfin, quelques modèles de certificats, courriers et mails sont fournis, même s'il est fort probable que vous préféreriez configurer tout cela selon vos propres habitudes. 
+
+
+## En savoir plus 
+
+Pour tout renseignement sur MedShakeEHR, consultez son [wiki dédié](https://github.com/MedShake/MedShakeEHR-base/wiki).
