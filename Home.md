@@ -56,6 +56,6 @@ Le module Gynécologie Obstétrique utilise cette fonctionnalité de MedShakeEHR
 Enfin, quelques modèles de certificats, courriers et mails sont fournis, même s'il est fort probable que vous préféreriez configurer tout cela selon vos propres habitudes. 
 
 
-## En savoir plus 
+## En savoir plus et tester
 
-Pour tout renseignement sur MedShakeEHR, consultez son [wiki dédié](https://github.com/MedShake/MedShakeEHR-base/wiki).
+Pour tout renseignement sur MedShakeEHR, consultez son [wiki dédié](https://github.com/MedShake/MedShakeEHR-base/wiki). Vous y trouverez toutes les instructions pour tester une version de MedShakeEHR + module GynObs !
