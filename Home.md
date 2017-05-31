@@ -59,3 +59,5 @@ Enfin, quelques modèles de certificats, courriers et mails sont fournis, même 
 ## En savoir plus et tester
 
 Pour tout renseignement sur MedShakeEHR, consultez son [wiki dédié](https://github.com/MedShake/MedShakeEHR-base/wiki). Vous y trouverez toutes les instructions pour tester une version de MedShakeEHR + module GynObs !
+
+Enfin, consultez la page [Utiliser MedShakeEHR + modGynObs au quotidien](https://github.com/MedShake/MedShakeEHR-modGynObs/wiki/Utiliser-MedShakeEHR---module-GynObs-au-quotidien) pour connaitre tous les trucs et astuces pour débuter correctement et apprécier ce logiciel ! 
